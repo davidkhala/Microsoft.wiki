@@ -1,6 +1,9 @@
-[Personal account portal](https://account.microsoft.com/)
+# Personal account  
+[portal](https://account.microsoft.com/)
 
 
+# Organization account 
+[portal: Microsoft 365 admin center](https://admin.microsoft.com/)
 
 It is not possible to transfer microsoft personal to organization account
 - Microsoft actually supports **2** accounts linked to the **same external e-mail address** (external means it does not end in outlook.com or hotmail.com)
