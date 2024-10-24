@@ -11,5 +11,5 @@ It is not possible to transfer microsoft personal to organization account
 - Microsoft actually supports **2** accounts linked to the **same external e-mail address** (external means it does not end in outlook.com or hotmail.com)
 
 [Close account](https://learn.microsoft.com/en-us/microsoft-365/commerce/close-your-account)
-
+- [Delete from Entra]https://learn.microsoft.com/en-us/entra/identity/users/directory-delete-howto#delete-the-organization
 
