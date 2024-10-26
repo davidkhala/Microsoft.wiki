@@ -10,6 +10,13 @@
 It is not possible to transfer microsoft personal to organization account
 - Microsoft actually supports **2** accounts linked to the **same external e-mail address** (external means it does not end in outlook.com or hotmail.com)
 
+Cheat to get one: bridge by Azure portal
+1. Create an Azure tenancy by your personal account
+2. Go to [Entra portal](https://entra.microsoft.com/), you can add new user with generated domain.
+3. The new user added is **Work or School** account
+
+
+
 [Close account](https://learn.microsoft.com/en-us/microsoft-365/commerce/close-your-account)
 - [Delete from Entra](https://learn.microsoft.com/en-us/entra/identity/users/directory-delete-howto#delete-the-organization)
 ## Bring your domain
