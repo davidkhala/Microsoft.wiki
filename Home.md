@@ -5,5 +5,3 @@ Install Microsoft Edge Browser for Enterprise
 Invoke-WebRequest -Uri https://bit.ly/3XqIMyq -OutFile MicrosoftEdgeEnterpriseX64.msi -UseBasicParsing
 ```
 
-
-MS Hongkong support hotline: 800969805
