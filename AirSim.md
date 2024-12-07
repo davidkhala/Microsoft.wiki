@@ -8,6 +8,8 @@ AirSim uses Unreal Engine to safely build, train, and test autonomous vehicles t
 
 # Deprecated
 - https://www.ithome.com/0/727/375.htm
+- Terminated by 15 Dec 2023 
+
 
 
 
