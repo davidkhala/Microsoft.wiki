@@ -23,3 +23,6 @@ Cheat to get one: bridge by Azure portal
 To replace ugly `onmicrosoft.com` domain
 
 [..If you are using Google Workspace](https://answers.microsoft.com/en-us/msoffice/forum/all/using-google-workspace-domain-for-microsoft/9341d554-6a29-462c-95fb-1b28ec0376b1)
+
+# Billing
+> Adding, removing, and reprocessing licensing assignments is only available within the [M365 Admin Center](https://github.com/davidkhala/Microsoft/wiki/M365).
