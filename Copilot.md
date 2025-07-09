@@ -1,4 +1,10 @@
-# Microsoft 365 Copilot Studio
+# Copilot Studio
+Entrances
+- [web](https://copilotstudio.microsoft.com)
+- Microsoft Teams App
+- In Microsoft 365 Apps
+- Menu item in Copilot Mobile App
+
 
 
 # Copilot Studio Kit
