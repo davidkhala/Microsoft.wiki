@@ -18,7 +18,9 @@ Parameters
     - > You must use **question nodes** in **topics** to author messages prompting the user for any required information.
     - > You must use **message nodes** in **topics** to author messages responding to the user (or call a tool from a topic).
 
-
+## Pipelines
+prerequisite
+- > Target Environments in pipelines must be enabled as [Managed Environments](https://github.com/davidkhala/power/wiki/Power-Platform#managed-environments).
 
 # Copilot Studio Kit
 A comprehensive set of capabilities designed to augment Microsoft Copilot Studio. 
