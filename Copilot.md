@@ -1,6 +1,6 @@
 # Copilot Studio
 Copilot Studio is part of [Power Platform](https://github.com/davidkhala/power/wiki/Power-Platform)
-
+- formerly known as [Power Virtual Agent](https://www.microsoft.com/en-us/microsoft-copilot/blog/copilot-studio/microsoft-power-virtual-agents-now-part-of-microsoft-copilot-studio/)
 Entrances
 - [web](https://copilotstudio.microsoft.com)
 - Microsoft Teams App
