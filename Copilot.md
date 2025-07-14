@@ -25,10 +25,15 @@ Parameters
   - The admin assigns this license to the maker in the [Microsoft Admin Center](https://admin.microsoft.com/#/users). 
   - You need a Copilot Studio tenant [prepaid message pack subscription](https://learn.microsoft.com/en-us/microsoft-copilot-studio/requirements-licensing#buy-a-tenant-license) before you can get this user license.
 - Be of `Copilot Studio authors` role in [Power Platform Admin Center](https://admin.powerplatform.microsoft.com/manage/tenantsettings).
-- Microsoft 365 Copilot license
+- Microsoft 365 Copilot license ($30 per user per month)
 - Copilot Studio [trial license](https://learn.microsoft.com/en-us/microsoft-copilot-studio/sign-up-individual)
 
-
+Add-on OpEx beyond license cost
+- `Copilot Studio pay-as-you-go` model by [billing policy associated with your Azure subscription](https://learn.microsoft.com/en-us/power-platform/admin/pay-as-you-go-set-up)
+  - Pay-as-you-go: $0.01 per message.
+- `Copilot Studio prepaid message subscription`
+  - Message packs: $200 per tenant per month for 25,000 messages.
+- 两种模式可以混合采用：The pay-as-you-go meter starts counting after you use your message pack entitlements.
 ## Pipelines
 prerequisite
 - > Target Environments in pipelines must be enabled as [Managed Environments](https://github.com/davidkhala/power/wiki/Power-Platform#managed-environments).
