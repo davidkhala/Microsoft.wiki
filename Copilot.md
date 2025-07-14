@@ -1,4 +1,6 @@
 # Copilot Studio
+Copilot Studio is part of [Power Platform](https://github.com/davidkhala/power/wiki/Power-Platform)
+
 Entrances
 - [web](https://copilotstudio.microsoft.com)
 - Microsoft Teams App
