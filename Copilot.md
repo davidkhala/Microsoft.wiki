@@ -1,11 +1,11 @@
 # Copilot Studio
 Copilot Studio is part of [Power Platform](https://github.com/davidkhala/power/wiki/Power-Platform)
 - formerly known as [Power Virtual Agent](https://www.microsoft.com/en-us/microsoft-copilot/blog/copilot-studio/microsoft-power-virtual-agents-now-part-of-microsoft-copilot-studio/)
+- Is different from *M365 Copilot*/*Copilot*
+
 Entrances
 - [web](https://copilotstudio.microsoft.com)
-- Microsoft Teams App
-- In Microsoft 365 Apps
-- Menu item in Copilot Mobile App
+- Power Platform
 
 Parameters
 - **Orchestration**: how agent responds to user
