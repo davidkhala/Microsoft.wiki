@@ -1,7 +1,7 @@
 # Copilot Studio
 Copilot Studio is part of 
 - includes formerly [Power Virtual Agent](https://www.microsoft.com/en-us/microsoft-copilot/blog/copilot-studio/microsoft-power-virtual-agents-now-part-of-microsoft-copilot-studio/) of [Power Platform](https://github.com/davidkhala/power/wiki/Power-Platform)
-- Integrate with M365 Copilot?
+- Integrate with M365 Copilot
   - > Copilot for Microsoft 365 customers will be able to use Copilot Studio for customization to provide tailored responses and workflows for unique scenarios.
 - Is different from *M365 Copilot*/*Copilot*
 
@@ -19,6 +19,10 @@ Parameters
     - > Tools can only be called explicitly from within a topic.
     - > You must use **question nodes** in **topics** to author messages prompting the user for any required information.
     - > You must use **message nodes** in **topics** to author messages responding to the user (or call a tool from a topic).
+
+License？
+- 
+
 
 ## Pipelines
 prerequisite
