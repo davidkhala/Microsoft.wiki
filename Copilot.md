@@ -13,7 +13,8 @@ Parameters
     - default for: prebuilt agent *IT Helpdesk*
     - > Agent tries to select a single topic to respond to the user, falling back to knowledge if configured.
     - > Tools can only be called explicitly from within a topic.
-
+    - > You must use **question nodes** in **topics** to author messages prompting the user for any required information.
+    - > You must use **message nodes** in **topics** to author messages responding to the user (or call a tool from a topic).
 
 
 
