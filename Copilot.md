@@ -20,8 +20,13 @@ Parameters
     - > You must use **question nodes** in **topics** to author messages prompting the user for any required information.
     - > You must use **message nodes** in **topics** to author messages responding to the user (or call a tool from a topic).
 
-License？
-- 
+[License](https://learn.microsoft.com/en-us/microsoft-copilot-studio/billing-licensing#getting-started-in-copilot-studio) entitlement can be in one of following methods
+- Copilot Studio user license (free based on paid dependency). 
+  - The admin assigns this license to the maker in the [Microsoft Admin Center](https://admin.microsoft.com/#/users). 
+  - You need a Copilot Studio tenant [prepaid message pack subscription](https://learn.microsoft.com/en-us/microsoft-copilot-studio/requirements-licensing#buy-a-tenant-license) before you can get this user license.
+- Be of `Copilot Studio authors` role in [Power Platform Admin Center](https://admin.powerplatform.microsoft.com/manage/tenantsettings).
+- Microsoft 365 Copilot license
+- Copilot Studio [trial license](https://learn.microsoft.com/en-us/microsoft-copilot-studio/sign-up-individual)
 
 
 ## Pipelines
