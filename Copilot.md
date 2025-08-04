@@ -20,6 +20,8 @@ Parameters
     - > You must use **question nodes** in **topics** to author messages prompting the user for any required information.
     - > You must use **message nodes** in **topics** to author messages responding to the user (or call a tool from a topic).
 
+
+## Pricing
 [License](https://learn.microsoft.com/en-us/microsoft-copilot-studio/billing-licensing#getting-started-in-copilot-studio) entitlement can be in one of following methods
 - Copilot Studio user license (free based on paid dependency). 
   - The admin assigns this license to the maker in the [Microsoft Admin Center](https://admin.microsoft.com/#/users). 
@@ -30,7 +32,8 @@ Parameters
 
 Add-on OpEx beyond license cost
 - `Copilot Studio pay-as-you-go` model by [billing policy associated with your Azure subscription](https://learn.microsoft.com/en-us/power-platform/admin/pay-as-you-go-set-up)
-  - Pay-as-you-go: $0.01 per message.
+  - $0.01 per message.
+  - Meter Name: `Pay As You Go Copilot Credit`
 - `Copilot Studio prepaid message subscription`
   - Message packs: $200 per tenant per month for 25,000 messages.
 - 两种模式可以混合采用：The pay-as-you-go meter starts counting after you use your message pack entitlements.
