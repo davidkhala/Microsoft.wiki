@@ -1,0 +1,1 @@
+[Microsoft for Financial Services](https://learn.microsoft.com/en-us/industry/financial-services/)
