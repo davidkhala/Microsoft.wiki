@@ -49,3 +49,9 @@ A comprehensive set of capabilities designed to augment Microsoft Copilot Studio
 
 prerequisite
 - an environment with Dataverse database enabled
+
+# Terminated: Copilot in M365
+> Microsoft announced on March 17 that starting April 15, 2026, Copilot Chat will no longer appear inside Word, Excel, PowerPoint, or OneNote.
+> - Copilot Chat remains available via web browser, Windows desktop app, and mobile app
+- Copilot Chat in Outlook remains available and is expanding to provide broader help across inbox and calendar content
+- Existing Copilot Chat history is not affected
