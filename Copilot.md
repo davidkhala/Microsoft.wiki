@@ -53,5 +53,5 @@ prerequisite
 # Copilot Chat in M365
 > Microsoft announced on March 17 that starting April 15, 2026, Copilot Chat will no longer appear inside Word, Excel, PowerPoint, or OneNote.
 > - Copilot Chat in Outlook remains available and is expanding to provide broader help across inbox and calendar content
-> Microsoft kills free Copilot Chat in Office apps
+> - _Microsoft kills free Copilot Chat in Office apps_
 - 想要在 Word/Excel/PPT/OneNote 裡使用 Copilot Chat → 必須購買 Microsoft 365 Copilot 授權。
